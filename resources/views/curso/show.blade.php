@@ -20,6 +20,21 @@
             </div>
         </div>
     </div>
+
+    <div class="row">
+        <div class="col">
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control" value="{{ $curso->teste }}" PHP disabled />
+                <label for="teste">teste</label>
+                @if($errors->has('teste'))
+                    <div class='invalid-feedback'>
+                        {{ $errors->first('teste') }}
+                    </div>
+                @endif
+            </div>
+        </div>
+    </div>
+    
     <div class="row">
         <div class="col">
             <div class="form-floating mb-3">

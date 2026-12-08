@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string("nome");
             $table->integer("duracao");
+            $table->string("teste");
             $table->softDeletes();
             $table->timestamps();
         });

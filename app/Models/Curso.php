@@ -21,6 +21,7 @@ class Curso extends Model implements Auditable
     protected $fillable = [
         "nome",
         "duracao",
+        "teste"
     ];
 
     public function disciplina() : HasMany{

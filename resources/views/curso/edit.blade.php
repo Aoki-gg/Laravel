@@ -38,6 +38,21 @@
                 </div>
             </div>
         </div>
+        <div class="row">
+            <div class="col">
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control @error('teste') is-invalid @enderror" name="teste"
+                        placeholder="teste" value="{{ $curso->teste }}" />
+                    <label for="teste">teste</label>
+                    @if($errors->has('teste'))
+                        <div class='invalid-feedback'>
+                            {{ $errors->first('teste') }}
+                        </div>
+                    @endif
+                </div>
+            </div>
+        </div>
+        
         <div class="row mb-5">
             <div class="col">
                 <a href="{{route('curso.index')}}" class="btn btn-secondary btn-block

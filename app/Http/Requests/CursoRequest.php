@@ -45,6 +45,7 @@ class CursoRequest extends FormRequest
         return [
         'nome' => "required|max:100|min:8|unique:cursos,nome,{$id}",
         'duracao' => "required",
+        'teste' => "required"
         ];
     }
 }

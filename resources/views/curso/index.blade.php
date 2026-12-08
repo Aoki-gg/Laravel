@@ -12,6 +12,7 @@
         <thead>
             <th class="text-secondary">NOME</th>
             <th class="d-none d-md-table-cell text-secondary">DURAÇÃO</th>
+            <th class="d-none d-md-table-cell text-secondary">Teste</th>
             <th class="text-secondary">AÇÕES</th>
         </thead>
         <tbody>
@@ -19,6 +20,7 @@
                         <tr>
                             <td>{{ $item->nome }}</td>
                             <td class="d-none d-md-table-cell">{{ $item->duracao }}</td>
+                            <td class="d-none d-md-table-cell">{{ $item->teste }}</td>
                             <td>
                                 @can("view", $item)
                                 <a href="{{route('curso.show', $item->id)}}" class="btn
